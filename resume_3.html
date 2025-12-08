@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amit Malhotra - Senior AI Engineer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a202c;       /* Dark Slate */
+            --accent: #2563eb;        /* Professional Blue */
+            --text: #2d3748;          /* Dark Gray */
+            --light-text: #64748b;    /* Light Gray */
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-print-color-adjust: exact;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 10.5pt; /* Optimized for single page density */
+            line-height: 1.35;
+            color: var(--text);
+            background: #f8fafc;
+            padding: 20px 0;
+        }
+
+        .page {
+            background: white;
+            width: 210mm; /* A4 width */
+            min-height: 297mm; /* A4 height */
+            margin: 0 auto;
+            padding: 30px 40px; /* Tighter margins */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        /* --- HEADER --- */
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 12px;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 24pt;
+            font-weight: 800;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .contact-row {
+            font-size: 9pt;
+            color: var(--primary);
+            font-weight: 500;
+        }
+
+        .contact-row span {
+            margin: 0 6px;
+            color: var(--accent);
+        }
+
+        .contact-row a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        /* --- SECTIONS --- */
+        .section-title {
+            font-size: 11pt;
+            font-weight: 700;
+            color: var(--accent);
+            text-transform: uppercase;
+            border-bottom: 1px solid var(--border);
+            margin: 10px 0 6px 0;
+            padding-bottom: 2px;
+            letter-spacing: 0.5px;
+        }
+
+        /* --- SUMMARY --- */
+        .summary {
+            font-size: 10pt;
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+
+        /* --- SKILLS GRID (Compact) --- */
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr; /* 3 columns for density */
+            gap: 8px 20px;
+            margin-bottom: 10px;
+            font-size: 9.5pt;
+        }
+
+        .skill-group strong {
+            display: block;
+            color: var(--primary);
+            font-size: 9pt;
+            text-transform: uppercase;
+            border-bottom: 1px solid #eee;
+            margin-bottom: 2px;
+        }
+
+        /* --- EXPERIENCE --- */
+        .job-block {
+            margin-bottom: 8px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 2px;
+        }
+
+        .job-title {
+            font-weight: 700;
+            font-size: 11pt;
+            color: var(--primary);
+        }
+
+        .company {
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .date {
+            font-size: 9.5pt;
+            font-weight: 500;
+            color: var(--primary);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            position: relative;
+            padding-left: 12px;
+            margin-bottom: 2px;
+            text-align: justify;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Bold project names inside bullets */
+        .project-tag {
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        /* --- EDUCATION & CERTS (Compact Row) --- */
+        .education-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 2px;
+        }
+        
+        .cert-list {
+            font-size: 9.5pt;
+            margin-top: 4px;
+        }
+
+        /* --- PRINT BUTTON --- */
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--accent);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .page { width: 100%; margin: 0; padding: 0 0 0 0; box-shadow: none; }
+            .print-btn { display: none; }
+            /* Force fit one page */
+            html, body { height: 100%; overflow: hidden; }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">Download PDF</button>
+
+    <div class="page">
+        <header>
+            <h1>Amit Malhotra</h1>
+            <div class="contact-row">
+                New Delhi, India 110058 <span>|</span>
+                <a href="mailto:amit030319@gmail.com">amit030319@gmail.com</a> <span>|</span>
+                +91-9870449879 <span>|</span>
+                <a href="#">linkedin.com/in/amitmalhotra</a>
+            </div>
+        </header>
+
+        <div class="summary">
+            <strong>Senior AI/ML Engineer</strong> with 7+ years of experience architecting enterprise-scale solutions for Fortune 500s (Infosys, Orange) and high-growth startups. Expert in <strong>Generative AI, RAG Systems, and NLP</strong>, with a track record of deploying LLMs that improve operational efficiency by up to 40%. Specialized in leading cross-functional teams to build scalable AI products on Azure/AWS.
+        </div>
+
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-container">
+            <div class="skill-group">
+                <strong>GenAI & NLP</strong>
+                LLaMA 3, Mistral, GPT-4, RAG, LangChain, LangGraph, Transformers, Hugging Face, Vector DBs.
+            </div>
+            <div class="skill-group">
+                <strong>Machine Learning</strong>
+                XGBoost, LightGBM, Random Forest, NCF, Deep Learning (PyTorch/TensorFlow), Scikit-learn.
+            </div>
+            <div class="skill-group">
+                <strong>Engineering & Cloud</strong>
+                Python, SQL, PySpark, FastAPI, Docker, Kubernetes, Azure AI, AWS, CI/CD, Grafana.
+            </div>
+        </div>
+
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="job-block">
+            <div class="job-header">
+                <div><span class="job-title">Senior AI Engineer</span> <span class="company">– Marketstar</span></div>
+                <div class="date">March 2024 – Present</div>
+            </div>
+            <ul>
+                <li><span class="project-tag">Enterprise RAG Systems:</span> Architected and deployed HR chatbot and AI sales coach using Open Source LLMs (LLaMA 3.1, Mistral 8x7B), reducing training onboarding time by <strong>35%</strong>.</li>
+                <li><span class="project-tag">Multi-Agent Sales Analysis:</span> Engineered a complex application using <strong>LangGraph</strong> to automate pitch analysis; agents evaluate calls qualitatively, reducing manual review time by <strong>50%</strong>.</li>
+                <li><span class="project-tag">Nytro Role-Play Platform:</span> Developed a dynamic memory system and adaptive rubrics for the Nytro platform, personalizing training based on historical data for 15+ global sales teams.</li>
+                <li><span class="project-tag">Leading cross functional teams:</span> Working directly with product owners of Internal AI products GamePlan and Nytro in scoping AI Solutions and leading a team to build the solutions on scale.</li>
+                <li><span class="project-tag">Live Coaching & Scoring:</span> Built a real-time scoring system using quantized LLMs and the DIRECT framework; optimized inference on Azure to enhance coach performance.</li>
+                <li><span class="project-tag">Classification & Analytics:</span> Implemented text classification (spaCy/NLTK) for call-type identification, improving scenario targeting by 40%, and built executive dashboards for 15+ teams.</li>
+            </ul>
+        </div>
+
+        <div class="job-block">
+            <div class="job-header">
+                <div><span class="job-title">AI/ML Software Engineer</span> <span class="company">– Orange Business Services</span></div>
+                <div class="date">Aug 2022 – March 2024</div>
+            </div>
+            <ul>
+                <li><span class="project-tag">Enterprise Chatbot:</span> Engineered an NLP-powered assistant using <strong>RASA and FastAPI</strong>, handling high-volume queries which increased user engagement by 40% and cut support response time by 50%.</li>
+                <li><span class="project-tag">Churn Prediction:</span> Developed ensemble models (Random Forest, XGBoost, LightGBM) to identify at-risk customers with <strong>85% accuracy</strong>, directly reducing churn by 20%.</li>
+                <li><span class="project-tag">Predictive Maintenance:</span> Integrated IoT sensor data with SVM/Decision Tree algorithms to predict hardware failures, achieving 80%+ accuracy and reducing downtime by 25%.</li>
+                <li><span class="project-tag">Model Optimization:</span> Implemented Bayesian optimization and online learning pipelines to ensure model adaptability in production environments.</li>
+            </ul>
+        </div>
+
+        <div class="job-block">
+            <div class="job-header">
+                <div><span class="job-title">Solution Engineer</span> <span class="company">– Indihood</span></div>
+                <div class="date">Oct 2021 – July 2022</div>
+            </div>
+            <ul>
+                <li><span class="project-tag">Fraud Detection:</span> Deployed anomaly detection algorithms for financial transactions, successfully reducing fraudulent activities by <strong>30%</strong>.</li>
+                <li><span class="project-tag">Credit Risk (Avanti Finance):</span> Built credit risk assessment models using ensemble learning, integrated into the loan platform to streamline onboarding and reduce default rates by 25%.</li>
+            </ul>
+        </div>
+
+        <div class="job-block">
+            <div class="job-header">
+                <div><span class="job-title">System Engineer</span> <span class="company">– Infosys</span></div>
+                <div class="date">Oct 2018 – Oct 2021</div>
+            </div>
+            <ul>
+                <li><span class="project-tag">VMware Automation:</span> Developed high-availability RESTful APIs (Flask) serving 1000+ daily requests with 99.9% uptime; optimized queries to improve response speed by 30%.</li>
+                <li><span class="project-tag">Monitoring & QA:</span> Built alerting systems using <strong>Grafana/Prometheus</strong>, reducing incident MTTR by 60%, and implemented comprehensive unit testing (PyTest).</li>
+            </ul>
+        </div>
+
+        <h2 class="section-title">Education & Certifications</h2>
+        <div style="margin-bottom: 8px;">
+            <div class="education-row">
+                <strong>Post Graduate Diploma in Data Science & AI</strong>
+                <span>University of Texas at Austin| 2024</span>
+            </div>
+            <div class="education-row">
+                <strong>Bachelor of Computer Applications (BCA)</strong>
+                <span>Vivekananda Institute of Professional Studies | 2018</span>
+            </div>
+        </div>
+        
+        <div class="cert-list">
+            <strong>Certifications:</strong> Microsoft Azure AI Fundamentals (AI-900) • Data Science & ML Professional Certificate • Python Programming Excellence (Coding Ninjas) • Data Structures & Algorithms
+        </div>
+    </div>
+</body>
+</html>

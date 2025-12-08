@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amit Malhotra - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Calibri', 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: white;
+            padding: 40px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 15px;
+        }
+        
+        .header h1 {
+            font-size: 32px;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+        
+        .contact-info {
+            font-size: 11px;
+            color: #555;
+            margin-top: 8px;
+        }
+        
+        .contact-info span {
+            margin: 0 10px;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+        
+        .section-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #2c3e50;
+            text-transform: uppercase;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+        
+        .summary {
+            font-size: 11px;
+            text-align: justify;
+            line-height: 1.5;
+            color: #444;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 8px;
+            font-size: 10px;
+        }
+        
+        .skill-item {
+            line-height: 1.5;
+        }
+        
+        .skill-category {
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        
+        .experience-item {
+            margin-bottom: 18px;
+        }
+        
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        
+        .job-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        
+        .company {
+            font-size: 12px;
+            color: #555;
+            font-style: italic;
+        }
+        
+        .date {
+            font-size: 10px;
+            color: #666;
+            font-weight: 600;
+        }
+        
+        .responsibilities {
+            list-style-position: outside;
+            margin-left: 18px;
+            font-size: 10px;
+            line-height: 1.5;
+        }
+        
+        .responsibilities li {
+            margin-bottom: 5px;
+        }
+        
+        .education-item {
+            margin-bottom: 12px;
+        }
+        
+        .degree {
+            font-size: 12px;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        
+        .institution {
+            font-size: 11px;
+            color: #555;
+            font-style: italic;
+        }
+        
+        .cert-list {
+            list-style-position: outside;
+            margin-left: 18px;
+            font-size: 10px;
+            line-height: 1.6;
+        }
+        
+        .achievements {
+            list-style-position: outside;
+            margin-left: 18px;
+            font-size: 10px;
+            line-height: 1.6;
+        }
+        
+        strong {
+            color: #2c3e50;
+            font-weight: 700;
+        }
+        
+        .print-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        
+        .print-button:hover {
+            background: #2980b9;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+                max-width: 100%;
+            }
+            
+            .print-button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-button" onclick="window.print()">Download as PDF</button>
+    
+    <div class="header">
+        <h1>AMIT MALHOTRA</h1>
+        <div class="contact-info">
+            <span>📍 New Delhi, India 110058</span>
+            <span>|</span>
+            <span>📧 amit030319@gmail.com</span>
+            <span>|</span>
+            <span>📱 +91-9870449879</span>
+            <span>|</span>
+            <span>🔗 LinkedIn Profile</span>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="summary">
+            Results-driven AI/ML Engineer with 7+ years of experience in Artificial Intelligence, Machine Learning, and Data Science. Proven expertise in developing enterprise-scale AI solutions, including RAG systems, NLP chatbots, and predictive models at Fortune 500 companies (Infosys, Orange) and high-growth startups. Specialized in LLMs, deep learning, and cloud-based AI deployments. Demonstrated success in leading cross-functional teams and delivering solutions that improve operational efficiency by up to 40%.
+        </p>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <span class="skill-category">Programming & Libraries:</span> Python, SQL, Flask, FastAPI, LangChain, Transformers, PyTorch, TensorFlow, scikit-learn, NLTK, spaCy, Hugging Face
+            </div>
+            <div class="skill-item">
+                <span class="skill-category">AI/ML Technologies:</span> Large Language Models (LLaMA, Mistral, GPT), RAG Systems, NLP, Computer Vision, Deep Learning, Ensemble Learning, Bayesian Optimization
+            </div>
+            <div class="skill-item">
+                <span class="skill-category">ML Frameworks & Tools:</span> XGBoost, LightGBM, Random Forest, SVM, Neural Collaborative Filtering (NCF), PySpark, RASA, LangGraph
+            </div>
+            <div class="skill-item">
+                <span class="skill-category">Cloud & DevOps:</span> Azure AI, AWS, Docker, Kubernetes, CI/CD, Prometheus, Grafana
+            </div>
+            <div class="skill-item">
+                <span class="skill-category">Data & Databases:</span> PostgreSQL, MongoDB, Data Mining, Statistical Analysis, Feature Engineering, A/B Testing
+            </div>
+            <div class="skill-item">
+                <span class="skill-category">Specializations:</span> Recommendation Systems, Fraud Detection, Predictive Maintenance, Churn Prediction, Text Classification, NER
+            </div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Professional Experience</h2>
+        
+        <div class="experience-item">
+            <div class="experience-header">
+                <div>
+                    <div class="job-title">Senior AI Engineer</div>
+                    <div class="company">Marketstar</div>
+                </div>
+                <div class="date">March 2024 – Present</div>
+            </div>
+            <ul class="responsibilities">
+                <li>Architected and deployed <strong>RAG-based AI systems</strong> using open-source LLMs (LLaMA 3.1, Mistral 8x7B) for HR chatbot and AI sales coach, improving training efficiency by 35%</li>
+                <li>Built <strong>AI-powered live coaching scoring system</strong> using quantized LLMs and DIRECT framework, enhancing coach performance across 15+ sales teams</li>
+                <li>Developed <strong>multi-agent AI application</strong> using LangGraph for sales pitch analysis, automating evaluation processes and reducing review time by 50%</li>
+                <li>Led <strong>cross-functional team</strong> of data scientists, data engineers, and DevOps engineers to deliver internal AI product enhancements</li>
+                <li>Created <strong>dynamic memory system</strong> for Nytro role-play platform that personalizes training based on historical performance data and adaptive rubrics</li>
+                <li>Implemented <strong>text classification models</strong> for call type identification using NLP libraries (NLTK, spaCy, Hugging Face), improving scenario targeting by 40%</li>
+                <li>Built <strong>interactive dashboards</strong> delivering actionable insights to 15+ sales teams and management</li>
+                <li>Scaled AI applications on <strong>Azure Cloud Platform</strong>, ensuring high availability and performance optimization</li>
+            </ul>
+        </div>
+        
+        <div class="experience-item">
+            <div class="experience-header">
+                <div>
+                    <div class="job-title">AI/ML Software Engineer</div>
+                    <div class="company">Orange Business Services</div>
+                </div>
+                <div class="date">August 2022 – March 2024</div>
+            </div>
+            <ul class="responsibilities">
+                <li>Engineered <strong>NLP-powered chatbot</strong> using RASA and FastAPI, increasing user engagement metrics by 40% and reducing support response time by 50%</li>
+                <li>Designed <strong>advanced recommendation system</strong> using collaborative filtering, matrix factorization, and deep learning (NCF, Wide & Deep) in PySpark, driving 30% increase in service adoption</li>
+                <li>Developed <strong>customer churn prediction model</strong> using ensemble methods (Random Forest, XGBoost, LightGBM), achieving 85% accuracy and reducing churn by 20%</li>
+                <li>Built <strong>predictive maintenance system</strong> integrating IoT sensor data with ML algorithms (SVM, Decision Trees), achieving 80%+ accuracy in hardware failure prediction and reducing downtime by 25%</li>
+                <li>Implemented <strong>Bayesian optimization and online learning</strong> techniques to enhance model adaptability, improving prediction accuracy by 15%</li>
+            </ul>
+        </div>
+        
+        <div class="experience-item">
+            <div class="experience-header">
+                <div>
+                    <div class="job-title">Solution Engineer</div>
+                    <div class="company">Indihood</div>
+                </div>
+                <div class="date">October 2021 – July 2022</div>
+            </div>
+            <ul class="responsibilities">
+                <li>Designed and deployed <strong>fraud detection algorithms</strong> using anomaly detection and supervised learning, reducing fraudulent transactions by 30%</li>
+                <li>Built <strong>credit risk assessment models</strong> using ensemble learning and statistical techniques, achieving 25% reduction in loan default rates</li>
+                <li>Integrated <strong>machine learning features</strong> into Avanti Finance's loan application platform, streamlining customer onboarding and reducing processing time by 40%</li>
+            </ul>
+        </div>
+        
+        <div class="experience-item">
+            <div class="experience-header">
+                <div>
+                    <div class="job-title">System Engineer</div>
+                    <div class="company">Infosys</div>
+                </div>
+                <div class="date">October 2018 – October 2021</div>
+            </div>
+            <ul class="responsibilities">
+                <li>Developed <strong>RESTful APIs</strong> using Flask framework for VMware automation products, serving 1000+ daily requests with 99.9% uptime</li>
+                <li>Built <strong>monitoring and alerting systems</strong> using Grafana and Prometheus for Linux/Windows VMs, reducing incident response time by 60%</li>
+                <li>Implemented <strong>unit testing frameworks</strong> and conducted comprehensive testing, improving code quality and reducing production bugs by 45%</li>
+                <li>Optimized API performance through code refactoring and database query optimization, achieving 30% improvement in response times</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="education-item">
+            <div class="degree">Post Graduate Diploma in Data Science & AI</div>
+            <div class="institution">University of Texas at Austin – Delhi | January 2024</div>
+        </div>
+        <div class="education-item">
+            <div class="degree">Bachelor of Computer Applications (BCA)</div>
+            <div class="institution">Vivekananda Institute of Professional Studies, New Delhi | January 2018</div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Certifications</h2>
+        <ul class="cert-list">
+            <li>Azure AI Fundamentals (AI-900) – Microsoft</li>
+            <li>Data Science and Machine Learning Professional Certificate</li>
+            <li>Python Programming Excellence – Coding Ninjas</li>
+            <li>Data Structures and Algorithms Certificate of Excellence</li>
+        </ul>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">Key Achievements</h2>
+        <ul class="achievements">
+            <li>Led AI initiatives that improved operational efficiency by 40% across multiple business functions</li>
+            <li>Reduced fraudulent transactions by 30% through advanced ML algorithms</li>
+            <li>Managed cross-functional teams of 10+ members across data science, engineering, and DevOps</li>
+            <li>Deployed 15+ production-grade AI/ML models serving thousands of users daily</li>
+        </ul>
+    </div>
+</body>
+</html>
